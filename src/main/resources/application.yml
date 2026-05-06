@@ -1,0 +1,27 @@
+server:
+  port: 8090
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/aaa?useUnicode=true&characterEncoding=UTF-8&serverTimezone=GMT%2B8
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      logic-delete-field: 1
+      logic-not-delete-value: 0
+  mapper-locations: classpath:mapper/*.xml
+
+
+#self
+shopping:
+  image:
+    savePath: D:\\Springboot\\images
+    maxSize: 4194304
+  user:
+    resetPassword: 123456
