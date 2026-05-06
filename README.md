@@ -9,6 +9,18 @@
 **毕业设计所有选题地址：
 [https://blog.csdn.net/m0_46479461?type=blog](https://blog.csdn.net/m0_46479461?type=blog)**
 
+
+
+## 接毕业设计和论文
+
+### 作者微信：TELLER-STORY QQ：480644915 (支持部署调试、支持代做毕设)
+
+### 接javaweb、python、小程序、H5、APP、各种管理系统等开发
+
+### 选题+开题报告+任务书+程序定制+安装调试+论文+答辩ppt
+
+
+
 # 基于Springboot+Vue的二手商城交易平台闲置物品商城(源码+数据库+论文+讲解视频)
 
 ## 1，需求分析
